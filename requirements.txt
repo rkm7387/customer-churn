@@ -1,0 +1,13 @@
+ipykernel
+mysql-connector-python
+pandas
+seaborn
+scikit-learn
+matplotlib
+plotly
+nbformat>=4.2.0
+scipy
+imblearn
+xgboost
+tensorflow
+lightgbm
